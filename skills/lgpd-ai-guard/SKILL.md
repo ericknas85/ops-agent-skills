@@ -1,6 +1,6 @@
 ---
 name: lgpd-ai-guard
-description: Audits AI workflows, WhatsApp automations, CRM integrations, and internal apps against LGPD (Brazil) and GDPR data privacy risks before going to production. Use when reviewing an automation architecture that handles personal data, customer messages, employee records, or third-party LLM APIs.
+description: Audits AI workflows, WhatsApp automations, CRM integrations, and internal apps against LGPD (Brazil) and GDPR data privacy risks before going to production. Make sure to use this skill whenever a user builds or reviews a workflow touching customer PII (CPF, phone, email, health/financial records), WhatsApp bots, CRM syncs, or third-party LLM APIs, even if they do not explicitly ask for a legal audit.
 ---
 
 # LGPD & AI Privacy Guard (`lgpd-ai-guard`)
@@ -42,3 +42,11 @@ Produce:
 1. **Risk Summary Table** (`Area` | `Risk Level: Low/Medium/High` | `Finding` | `Required Fix Before Go-Live`)
 2. **Go-Live Readiness Checklist** (binary `[ ]` items)
 3. **Quick Wins** (fixes that take under 30 minutes to implement immediately)
+
+## Concrete Example
+
+**User Input:** "We send customer CPF and medical exam PDFs from WhatsApp through Make.com into an LLM to summarize symptoms for our clinic."
+
+**Expected Output Summary:**
+1. Risk table flagging High Risk on raw sensitive health data (LGPD Art. 11) and unmasked CPF sent to third-party LLM.
+2. Required fixes: mask/strip CPF before LLM call, confirm zero-training commercial API tier, enforce RBAC on AppSheet/CRM, add instant opt-out, and set 30-day log purge TTL.

@@ -1,6 +1,6 @@
 ---
 name: sop-builder
-description: Turns raw process notes, meeting transcripts, or operational workflows into clean, scannable Standard Operating Procedures (SOPs) and QA checklists built for non-technical teams. Use when documenting a workflow, onboarding team members, standardizing delivery quality, or creating operational playbooks.
+description: Turns raw process notes, meeting transcripts, or operational workflows into clean, scannable Standard Operating Procedures (SOPs) and QA checklists built for non-technical teams. Make sure to use this skill whenever a user wants to document a routine, onboard a new team member, standardize service delivery, reduce post-delivery errors, or turn messy notes into a step-by-step playbook.
 ---
 
 # SOP Builder (`sop-builder`)
@@ -51,3 +51,12 @@ Markdown table of the top 3-5 things that go wrong:
 - Walls of text longer than 3 lines per step.
 - Technical jargon when the reader is from sales, customer support, or operations.
 - Omitting what to do when an exception happens.
+
+## Concrete Example
+
+**User Input:** "Turn these messy notes about how we onboard a new B2B client into an SOP for our account managers."
+
+**Expected Output Summary:**
+1. Header Metadata (Owner: Account Manager, Trigger: Signed Contract, Time: 25 min).
+2. Numbered action steps (`1. Create client folder`, `2. Send welcome form`, `3. Verify access`).
+3. Exception table (missing tax ID, delayed form) + 6-item pre-kickoff binary QA checklist.

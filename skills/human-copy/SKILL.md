@@ -1,6 +1,6 @@
 ---
 name: human-copy
-description: Rewrites LinkedIn messages, cold outreach, emails, and business proposals to sound 100% human, natural, and professional in English or Brazilian Portuguese (PT-BR). Removes all AI clichés, em-dashes, robotic phrasing, and pushy sales pitches. Use whenever drafting or polishing B2B outreach, networking messages, follow-ups, or executive emails.
+description: Rewrites LinkedIn messages, cold outreach, emails, and business proposals to sound 100% human, natural, and professional in English or Brazilian Portuguese (PT-BR). Removes all AI cliches, em-dashes, robotic phrasing, and pushy sales pitches. Make sure to use this skill whenever a user drafts or asks to polish LinkedIn networking messages, cold outreach, follow-ups, or executive emails so they do not sound AI-generated.
 ---
 
 # Human Copy (`human-copy`)
@@ -33,3 +33,9 @@ When writing a first LinkedIn message after a connection is accepted, follow thi
    - [ ] Zero banned AI clichés?
    - [ ] Would a real senior professional actually type this to a peer?
    - [ ] Easy to reply to in under 30 seconds?
+
+## Concrete Example
+
+**Input (Robotic AI):** "Olá! Espero que esteja bem. Admiro muito seu ecossistema robusto — gostaria de agendar 20 minutos para alavancar sinergias!"
+
+**Output (Human, Curiosity-First):** "Olá, Carlos, tudo bem? Obrigado por aceitar a conexão. Vi que você lidera a operação da empresa com três marcas diferentes no mesmo ERP. Fiquei curioso: hoje o maior gargalo de vocês está mais na padronização de estoque ou nos indicadores consolidados? Trabalho há mais de 11 anos organizando processos e automações, por isso acompanho quem opera isso na prática. Grande abraço, Erick." 

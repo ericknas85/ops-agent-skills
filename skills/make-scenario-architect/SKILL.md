@@ -1,6 +1,6 @@
 ---
 name: make-scenario-architect
-description: Designs production-grade Make.com (and Zapier) automation scenarios with strict JSON validation, error handlers, idempotency, rate-limit protection, and operations budget estimation. Use when designing, auditing, or troubleshooting Make.com scenarios, AI pipelines, or webhook-to-API integrations.
+description: Designs production-grade Make.com (and Zapier) automation scenarios with strict JSON validation, error handlers, idempotency, rate-limit protection, and operations budget estimation. Make sure to use this skill whenever a user asks to build, audit, optimize, or debug a Make.com scenario, webhook integration, AI pipeline, or complains about high Make operations usage or silent workflow failures.
 ---
 
 # Make Scenario Architect (`make-scenario-architect`)
@@ -48,3 +48,12 @@ Calculate:
 - Passing unparsed free-text LLM output directly into GraphQL/REST mutations.
 - Using 1-minute polling schedules when an instant webhook is available.
 - Leaving scenarios without a fallback alert when an API token expires or a schema changes.
+
+## Concrete Example
+
+**User Input:** "Design a Make.com scenario that receives a new row from AppSheet, calls Gemini to generate product copy, and sends it to Shopify via HTTP."
+
+**Expected Output Summary:**
+1. Contract: Instant Webhook trigger, `sku` idempotency check in Data Store.
+2. Module table (Webhook -> Data Store Search -> Gemini Structured JSON -> Parse JSON -> Router -> Shopify GraphQL -> Status Log) with exact ops cost per run (e.g., 8 ops/run).
+3. Error handling: `Break` (3 retries / 5 min) on 429/5xx, fallback branch + human alert on invalid JSON or GraphQL `userErrors`.

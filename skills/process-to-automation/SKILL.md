@@ -1,6 +1,6 @@
 ---
 name: process-to-automation
-description: Maps messy real-world business processes into clear BPMN/Mermaid workflows, identifies operational bottlenecks, and decides what should be solved with simple rules/no-code automation versus Generative AI. Use when a user describes a manual workflow, operational bottleneck, or asks how to automate a business process without breaking what already works.
+description: Maps messy real-world business processes into clear BPMN/Mermaid workflows, identifies operational bottlenecks, and decides what should be solved with simple rules/no-code automation versus Generative AI. Make sure to use this skill whenever a user describes a repetitive manual routine, asks how to automate an operation, mentions spreadsheets/WhatsApp/CRM bottlenecks, or wants to apply AI to a workflow without breaking what already works.
 ---
 
 # Process to Automation (`process-to-automation`)
@@ -47,3 +47,12 @@ Provide:
 - Never recommend building custom microservices or complex cloud infrastructure when a 5-module no-code scenario solves the problem in 2 days.
 - Never use an LLM to do simple math, date comparisons, or exact string matching.
 - Never omit error handling, logging, or ownership (who gets alerted when a run fails).
+
+## Concrete Example
+
+**User Input:** "Our reception team spends 3 hours a day copying patient leads from WhatsApp into a Google Sheet and sending manual appointment reminders."
+
+**Expected Output Summary:**
+1. As-Is Mermaid diagram (`WhatsApp -> Manual Copy -> Sheet -> Manual Reminder`).
+2. Decision Matrix: `Copy lead to Sheet` = Standard Automation (webhook, 100% deterministic); `Answer unstructured prep questions` = AI + Validation; `Reschedule complex cases` = Keep Human.
+3. To-Be Mermaid diagram with error log and named reception supervisor + 2-week rollout plan.
