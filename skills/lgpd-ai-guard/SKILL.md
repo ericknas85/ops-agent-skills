@@ -1,6 +1,6 @@
 ---
 name: lgpd-ai-guard
-description: Audits AI workflows, WhatsApp automations, CRM integrations, and internal apps against LGPD (Brazil) and GDPR data privacy risks before going to production. Make sure to use this skill whenever a user builds or reviews a workflow touching customer PII (CPF, phone, email, health/financial records), WhatsApp bots, CRM syncs, or third-party LLM APIs, even if they do not explicitly ask for a legal audit.
+description: Audits AI workflows, WhatsApp bots, CRMs, and internal apps against LGPD (Brazil) and GDPR privacy risks before go-live. Use whenever personal data (CPF, health, finance) touches automations or LLM APIs.
 ---
 
 # LGPD & AI Privacy Guard (`lgpd-ai-guard`)

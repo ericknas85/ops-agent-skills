@@ -1,6 +1,6 @@
 ---
 name: automation-roi-case
-description: Calculates hours saved, direct cost reduction, payback period, and builds an executive-ready business case for automation and AI projects. Make sure to use this skill whenever a user needs to justify an automation budget to leadership, price a consulting sprint, estimate payback, or quantify how much money and time an AI or no-code workflow will save.
+description: Builds CFO-ready automation ROI business cases with conservative/realistic hours saved, net monthly savings, and payback period. Use when justifying budgets, pricing sprints, or quantifying workflow ROI.
 ---
 
 # Automation ROI Case (`automation-roi-case`)
@@ -58,3 +58,7 @@ Build a grounded, conservative, executive-ready ROI business case for process au
 **Expected Output Summary:**
 1. Comparison table showing Current (175 h/mo, R$ 8,750/mo) vs. Conservative (65% gain) vs. Realistic (10 h/mo, R$ 500/mo).
 2. Net monthly savings (R$ 7,850/mo realistic), Payback (~1.0 month), and 12-month Net ROI.
+
+## Definition of Done
+
+Both Conservative and Realistic scenarios are calculated with full setup + monthly run costs, explicit formulas, payback period, and 12-month Net ROI.

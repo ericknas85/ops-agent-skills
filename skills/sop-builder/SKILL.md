@@ -1,6 +1,6 @@
 ---
 name: sop-builder
-description: Turns raw process notes, meeting transcripts, or operational workflows into clean, scannable Standard Operating Procedures (SOPs) and QA checklists built for non-technical teams. Make sure to use this skill whenever a user wants to document a routine, onboard a new team member, standardize service delivery, reduce post-delivery errors, or turn messy notes into a step-by-step playbook.
+description: Converts raw process notes or transcripts into scannable Standard Operating Procedures (SOPs) and binary QA checklists for non-technical teams. Use for onboarding, standardizing delivery, or reducing post-release rework.
 ---
 
 # SOP Builder (`sop-builder`)
